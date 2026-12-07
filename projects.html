@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects | Mudassar Murtaza</title>
+<meta name="description" content="Selected data science, machine learning, IoT, and documentation projects by Mudassar Murtaza.">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site">
+  <nav class="container nav">
+    <a class="brand" href="index.html"><span class="mark">M</span>Mudassar</a>
+    <button class="menu-toggle" aria-label="Menu">Menu</button>
+    <ul class="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a class="btn" href="contact.html">Hire Me</a>
+  </nav>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Portfolio</span>
+      <h1>Selected <span class="grad-text">projects</span></h1>
+      <p class="lead">Case studies with the problem, the approach, the tools, and the result. Each project includes a live demo, a video, or a downloadable document where available.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:30px">
+    <div class="container">
+      <div class="grid">
+        <a class="card reveal" href="car-price.html">
+          <span class="tag">Machine Learning</span>
+          <h3>Used Car Price Prediction</h3>
+          <p>End-to-end regression project: cleaning, EDA, six models, and a tuned XGBoost with 88.9% test R².</p>
+          <div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">XGBoost</span><span class="chip">GridSearchCV</span></div>
+          <span class="more">Case study <svg class="ico" style="width:16px;height:16px"><use href="assets/img/icons.svg#i-arrow"/></svg></span>
+        </a>
+        <a class="card reveal" href="iot-monitor.html">
+          <span class="tag violet">IoT &amp; Embedded</span>
+          <h3>Patient Vital Monitor</h3>
+          <p>ESP32-based monitoring prototype with alert logic, LCD output, and cloud data streaming.</p>
+          <div class="chips"><span class="chip">ESP32</span><span class="chip">C++</span><span class="chip">MQTT</span><span class="chip">Firebase</span></div>
+          <span class="more">Case study <svg class="ico" style="width:16px;height:16px"><use href="assets/img/icons.svg#i-arrow"/></svg></span>
+        </a>
+        <a class="card reveal" href="#pdfs">
+          <span class="tag green">Machine Learning</span>
+          <h3>Titanic Survival Prediction</h3>
+          <p>Random Forest classifier served through a Flask web app that returns a survival probability in real time.</p>
+          <div class="chips"><span class="chip">Random Forest</span><span class="chip">Flask</span><span class="chip">Scikit-learn</span></div>
+          <span class="more">Technical report below <svg class="ico" style="width:16px;height:16px"><use href="assets/img/icons.svg#i-arrow"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="pdfs">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Documents</span>
+        <h2>Presentations &amp; technical reports</h2>
+        <p class="lead">Open in your browser or download to your device.</p>
+      </div>
+      <div class="pdf-list reveal">
+        <div class="pdf-item">
+          <div class="left">
+            <div class="ico-box" style="margin:0;width:46px;height:46px"><svg class="ico"><use href="assets/img/icons.svg#i-slides"/></svg></div>
+            <div><strong>Used Car Price Prediction: Presentation</strong><span>14 slides covering the concept, EDA, six models, tuning, and results</span></div>
+          </div>
+          <div class="acts">
+            <a href="assets/pdf/car_price_deck.pdf" target="_blank" rel="noopener"><svg class="ico" style="width:15px;height:15px;vertical-align:-3px"><use href="assets/img/icons.svg#i-open"/></svg> Open</a>
+            <a href="assets/pdf/car_price_deck.pdf" download><svg class="ico" style="width:15px;height:15px;vertical-align:-3px"><use href="assets/img/icons.svg#i-download"/></svg> Download</a>
+          </div>
+        </div>
+        <div class="pdf-item">
+          <div class="left">
+            <div class="ico-box" style="margin:0;width:46px;height:46px"><svg class="ico"><use href="assets/img/icons.svg#i-research"/></svg></div>
+            <div><strong>Titanic Survival Prediction: Technical Report</strong><span>11 pages covering the problem, the Random Forest approach, and the Flask app</span></div>
+          </div>
+          <div class="acts">
+            <a href="assets/pdf/titanic_report.pdf" target="_blank" rel="noopener"><svg class="ico" style="width:15px;height:15px;vertical-align:-3px"><use href="assets/img/icons.svg#i-open"/></svg> Open</a>
+            <a href="assets/pdf/titanic_report.pdf" download><svg class="ico" style="width:15px;height:15px;vertical-align:-3px"><use href="assets/img/icons.svg#i-download"/></svg> Download</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container row">
+    <span>&copy; <span id="year"></span> Mudassar Murtaza. All rights reserved.</span>
+    <div class="socials">
+      <a href="https://www.linkedin.com/in/mudassar-murtaza-997272201" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ico"><use href="assets/img/icons.svg#i-linkedin"/></svg></a>
+      <a href="https://kwork.com/user/ksir5009" target="_blank" rel="noopener" aria-label="Kwork"><svg class="ico"><use href="assets/img/icons.svg#i-work"/></svg></a>
+      <a href="mailto:ksir5009@gmail.com" aria-label="Email"><svg class="ico"><use href="assets/img/icons.svg#i-mail"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
