@@ -4,106 +4,181 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Projects | Mudassar Murtaza</title>
-<meta name="description" content="Selected data science, machine learning, IoT, and documentation projects by Mudassar Murtaza.">
+<meta name="description" content="Selected data science, machine learning, applied AI, and IoT projects by Mudassar Murtaza.">
+<meta name="theme-color" content="#151515">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<header class="site">
-  <nav class="container nav">
-    <a class="brand" href="index.html"><span class="mark">M</span>Mudassar</a>
-    <button class="menu-toggle" aria-label="Menu">Menu</button>
-    <ul class="menu">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="services.html">Services</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-    <a class="btn" href="contact.html">Hire Me</a>
-  </nav>
+<header class="top">
+  <a class="logo" href="index.html" aria-label="Mudassar Murtaza, home"><b>MM</b> Mudassar Murtaza</a>
+  <div class="top-right">
+    <a class="top-link" href="contact.html">Contact</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu <i aria-hidden="true"></i></button>
+  </div>
 </header>
-
-<main>
-  <section class="page-hero">
-    <div class="container">
-      <span class="eyebrow">Portfolio</span>
-      <h1>Selected <span class="grad-text">projects</span></h1>
-      <p class="lead">Case studies with the problem, the approach, the tools, and the result. Each project includes a live demo, a video, or a downloadable document where available.</p>
+<div class="overlay" id="menu" aria-hidden="true">
+  <nav aria-label="Main">
+    <ol>
+      <li><a href="index.html"><span>01</span>Home</a></li>
+      <li><a href="services.html"><span>02</span>Services</a></li>
+      <li><a href="projects.html"><span>03</span>Projects</a></li>
+      <li><a href="contact.html"><span>04</span>Contact</a></li>
+    </ol>
+    <div class="mini">
+      <a href="mailto:ksir5009@gmail.com">ksir5009@gmail.com</a>
+      <a href="https://wa.me/923136483257" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://kwork.com/user/ksir5009" target="_blank" rel="noopener">Kwork</a>
+      <a href="https://www.linkedin.com/in/mudassar-murtaza-997272201" target="_blank" rel="noopener">LinkedIn</a>
     </div>
-  </section>
+  </nav>
+</div>
+<main id="main">
 
-  <section style="padding-top:30px">
-    <div class="container">
-      <div class="grid">
-        <a class="card reveal" href="car-price.html">
-          <span class="tag">Machine Learning</span>
-          <h3>Used Car Price Prediction</h3>
-          <p>End-to-end regression project: cleaning, EDA, six models, and a tuned XGBoost with 88.9% test R².</p>
-          <div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">XGBoost</span><span class="chip">GridSearchCV</span></div>
-          <span class="more">Case study <svg class="ico" style="width:16px;height:16px"><use href="assets/img/icons.svg#i-arrow"/></svg></span>
-        </a>
-        <a class="card reveal" href="iot-monitor.html">
-          <span class="tag violet">IoT &amp; Embedded</span>
-          <h3>Patient Vital Monitor</h3>
-          <p>ESP32-based monitoring prototype with alert logic, LCD output, and cloud data streaming.</p>
-          <div class="chips"><span class="chip">ESP32</span><span class="chip">C++</span><span class="chip">MQTT</span><span class="chip">Firebase</span></div>
-          <span class="more">Case study <svg class="ico" style="width:16px;height:16px"><use href="assets/img/icons.svg#i-arrow"/></svg></span>
-        </a>
-        <a class="card reveal" href="#pdfs">
-          <span class="tag green">Machine Learning</span>
-          <h3>Titanic Survival Prediction</h3>
-          <p>Random Forest classifier served through a Flask web app that returns a survival probability in real time.</p>
-          <div class="chips"><span class="chip">Random Forest</span><span class="chip">Flask</span><span class="chip">Scikit-learn</span></div>
-          <span class="more">Technical report below <svg class="ico" style="width:16px;height:16px"><use href="assets/img/icons.svg#i-arrow"/></svg></span>
-        </a>
+<section class="phero" aria-labelledby="ph">
+  <div class="shape square" data-speed="0.1" aria-hidden="true"></div>
+  <a class="back label" href="index.html">&larr; Home</a>
+  <h1 id="ph" class="display mega" data-split>Selected projects</h1>
+  <div class="meta"><p class="lead rv">Each case study covers the problem, the approach, the tools, and the result. Demos, videos, and documents are included where available.</p></div>
+</section>
+
+<section class="sec cobalt band" aria-label="Used Car Price Prediction">
+  <a class="proj" href="car-price.html" style="color:inherit;display:grid">
+    <div class="ptxt">
+      <div>
+        <div class="label">01 / Machine learning</div>
+        <div class="pnum" aria-hidden="true" style="margin-top:28px">01</div>
+      </div>
+      <div>
+        <h3 class="rv" data-split>Used Car Price Prediction</h3>
+        <p class="rv" style="margin-top:26px">End-to-end regression project: cleaning, exploratory analysis, six models, and a tuned XGBoost with R² 0.889 on test data.</p>
+        <div class="rv" style="margin-top:26px"><div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">XGBoost</span><span class="chip">GridSearchCV</span><span class="chip">Presentation</span></div></div>
+        <div class="rv" style="margin-top:34px"><span class="plink">View case study <span class="arr" aria-hidden="true">&rarr;</span></span></div>
       </div>
     </div>
-  </section>
+    <div class="pimg mask" data-mask>
+      <img src="assets/img/shots/car-slide-01.jpg" alt="Car price prediction title slide" loading="lazy" decoding="async">
+      <span class="tag-big">Machine learning</span>
+    </div>
+  </a>
+</section>
 
-  <section id="pdfs">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="eyebrow">Documents</span>
-        <h2>Presentations &amp; technical reports</h2>
-        <p class="lead">Open in your browser or download to your device.</p>
+
+<section class="sec orange band" aria-label="Titanic Survival Predictor">
+  <a class="proj flip" href="titanic.html" style="color:inherit;display:grid">
+    <div class="ptxt">
+      <div>
+        <div class="label">02 / Applied AI</div>
+        <div class="pnum" aria-hidden="true" style="margin-top:28px">02</div>
       </div>
-      <div class="pdf-list reveal">
-        <div class="pdf-item">
-          <div class="left">
-            <div class="ico-box" style="margin:0;width:46px;height:46px"><svg class="ico"><use href="assets/img/icons.svg#i-slides"/></svg></div>
-            <div><strong>Used Car Price Prediction: Presentation</strong><span>14 slides covering the concept, EDA, six models, tuning, and results</span></div>
-          </div>
-          <div class="acts">
-            <a href="assets/pdf/car_price_deck.pdf" target="_blank" rel="noopener"><svg class="ico" style="width:15px;height:15px;vertical-align:-3px"><use href="assets/img/icons.svg#i-open"/></svg> Open</a>
-            <a href="assets/pdf/car_price_deck.pdf" download><svg class="ico" style="width:15px;height:15px;vertical-align:-3px"><use href="assets/img/icons.svg#i-download"/></svg> Download</a>
-          </div>
+      <div>
+        <h3 class="rv" data-split>Titanic Survival Predictor</h3>
+        <p class="rv" style="margin-top:26px">Random Forest trained on 891 passenger records, served through a Flask app with live predictions and confidence scores. Includes a full technical report.</p>
+        <div class="rv" style="margin-top:26px"><div class="chips"><span class="chip">Random Forest</span><span class="chip">Flask</span><span class="chip">scikit-learn</span><span class="chip">Live demo</span><span class="chip">Report</span></div></div>
+        <div class="rv" style="margin-top:34px"><span class="plink">View case study <span class="arr" aria-hidden="true">&rarr;</span></span></div>
+      </div>
+    </div>
+    <div class="pimg mask" data-mask>
+      <img src="assets/img/shots/titanic-poster.jpg" alt="Titanic survival predictor running in the browser" loading="lazy" decoding="async">
+      <span class="tag-big">Applied AI</span>
+    </div>
+  </a>
+</section>
+
+
+<section class="sec lime band" aria-label="Patient Vital Monitor (Prototype)">
+  <a class="proj" href="iot-monitor.html" style="color:inherit;display:grid">
+    <div class="ptxt">
+      <div>
+        <div class="label">03 / Embedded systems</div>
+        <div class="pnum" aria-hidden="true" style="margin-top:28px">03</div>
+      </div>
+      <div>
+        <h3 class="rv" data-split>Patient Vital Monitor (Prototype)</h3>
+        <p class="rv" style="margin-top:26px">ESP32 simulation with four sensor inputs, SpO2 alerting, an LCD display, and cloud streaming over MQTT and Firebase.</p>
+        <div class="rv" style="margin-top:26px"><div class="chips"><span class="chip">ESP32</span><span class="chip">MQTT</span><span class="chip">Firebase</span><span class="chip">Wokwi</span></div></div>
+        <div class="rv" style="margin-top:34px"><span class="plink">View case study <span class="arr" aria-hidden="true">&rarr;</span></span></div>
+      </div>
+    </div>
+    <div class="pimg mask" data-mask>
+      <img src="assets/img/shots/iot-poster.jpg" alt="Patient vital monitor simulation" loading="lazy" decoding="async">
+      <span class="tag-big">Embedded systems</span>
+    </div>
+  </a>
+</section>
+
+
+<section class="sec white" id="documents">
+  <div class="inner">
+    <div class="sec-head">
+      <div class="idx rv">04 / Documents</div>
+      <div>
+        <h2 class="lg display rv" data-split>Presentations and technical reports</h2>
+        <p class="lead rv">Open in your browser or download to your device.</p>
+      </div>
+    </div>
+    <div class="docs">
+      <div class="doc rv">
+        <div class="n">01</div>
+        <div>
+          <h3>Used Car Price Prediction: presentation</h3>
+          <p>14 slides: concept, exploratory analysis, six models, tuning, and results</p>
         </div>
-        <div class="pdf-item">
-          <div class="left">
-            <div class="ico-box" style="margin:0;width:46px;height:46px"><svg class="ico"><use href="assets/img/icons.svg#i-research"/></svg></div>
-            <div><strong>Titanic Survival Prediction: Technical Report</strong><span>11 pages covering the problem, the Random Forest approach, and the Flask app</span></div>
-          </div>
-          <div class="acts">
-            <a href="assets/pdf/titanic_report.pdf" target="_blank" rel="noopener"><svg class="ico" style="width:15px;height:15px;vertical-align:-3px"><use href="assets/img/icons.svg#i-open"/></svg> Open</a>
-            <a href="assets/pdf/titanic_report.pdf" download><svg class="ico" style="width:15px;height:15px;vertical-align:-3px"><use href="assets/img/icons.svg#i-download"/></svg> Download</a>
-          </div>
+        <div class="acts">
+          <a class="btn btn-sm" href="assets/pdf/car_price_deck.pdf" target="_blank" rel="noopener">Open <span class="arr" aria-hidden="true">&rarr;</span></a>
+          <a class="btn solid" href="assets/pdf/car_price_deck.pdf" download>Download <span class="arr" aria-hidden="true">&rarr;</span></a>
         </div>
       </div>
-    </div>
-  </section>
-</main>
-
-<footer class="site">
-  <div class="container row">
-    <span>&copy; <span id="year"></span> Mudassar Murtaza. All rights reserved.</span>
-    <div class="socials">
-      <a href="https://www.linkedin.com/in/mudassar-murtaza-997272201" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ico"><use href="assets/img/icons.svg#i-linkedin"/></svg></a>
-      <a href="https://kwork.com/user/ksir5009" target="_blank" rel="noopener" aria-label="Kwork"><svg class="ico"><use href="assets/img/icons.svg#i-work"/></svg></a>
-      <a href="mailto:ksir5009@gmail.com" aria-label="Email"><svg class="ico"><use href="assets/img/icons.svg#i-mail"/></svg></a>
+      <div class="doc rv">
+        <div class="n">02</div>
+        <div>
+          <h3>Titanic Survival Predictor: technical report</h3>
+          <p>11 pages: dataset, Random Forest method, Flask system design</p>
+        </div>
+        <div class="acts">
+          <a class="btn" href="assets/pdf/titanic_report.pdf" target="_blank" rel="noopener">Open <span class="arr" aria-hidden="true">&rarr;</span></a>
+          <a class="btn solid" href="assets/pdf/titanic_report.pdf" download>Download <span class="arr" aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
     </div>
   </div>
-</footer>
+</section>
 
+
+<section class="slab" aria-labelledby="cta">
+  <div class="inner">
+    <h2 id="cta" class="rv" data-split>Want a project like this?</h2>
+    <div class="row rv">
+      <p>Share your dataset description and goal. I will reply with a scope and a fixed price.</p>
+      <div class="btn-row">
+        <a class="btn solid" href="contact.html">Start a project <span class="arr" aria-hidden="true">&rarr;</span></a>
+        <a class="btn" href="https://wa.me/923136483257" target="_blank" rel="noopener">WhatsApp <span class="arr" aria-hidden="true">&rarr;</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+</main>
+<footer class="foot">
+  <div class="foot-big" aria-hidden="true">Mudassar Murtaza</div>
+  <div class="foot-row">
+    <span>&copy; <span id="year"></span> Mudassar Murtaza. All rights reserved.</span>
+    <nav aria-label="Footer">
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+      <a href="mailto:ksir5009@gmail.com">Email</a>
+      <a href="https://wa.me/923136483257" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://kwork.com/user/ksir5009" target="_blank" rel="noopener">Kwork</a>
+      <a href="https://www.linkedin.com/in/mudassar-murtaza-997272201" target="_blank" rel="noopener">LinkedIn</a>
+    </nav>
+  </div>
+</footer>
 <script src="assets/js/main.js"></script>
 </body>
 </html>

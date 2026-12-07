@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Titanic Survival Predictor | Case Study | Mudassar Murtaza</title>
+<meta name="description" content="Case study: a Random Forest survival model served through a Flask web app with live predictions.">
+<meta name="theme-color" content="#151515">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="logo" href="index.html" aria-label="Mudassar Murtaza, home"><b>MM</b> Mudassar Murtaza</a>
+  <div class="top-right">
+    <a class="top-link" href="contact.html">Contact</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu <i aria-hidden="true"></i></button>
+  </div>
+</header>
+<div class="overlay" id="menu" aria-hidden="true">
+  <nav aria-label="Main">
+    <ol>
+      <li><a href="index.html"><span>01</span>Home</a></li>
+      <li><a href="services.html"><span>02</span>Services</a></li>
+      <li><a href="projects.html"><span>03</span>Projects</a></li>
+      <li><a href="contact.html"><span>04</span>Contact</a></li>
+    </ol>
+    <div class="mini">
+      <a href="mailto:ksir5009@gmail.com">ksir5009@gmail.com</a>
+      <a href="https://wa.me/923136483257" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://kwork.com/user/ksir5009" target="_blank" rel="noopener">Kwork</a>
+      <a href="https://www.linkedin.com/in/mudassar-murtaza-997272201" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </nav>
+</div>
+<main id="main">
+
+<section class="phero orange" aria-labelledby="ph">
+  <div class="shape tri" style="background:var(--ink);right:6vw;top:18vh" data-speed="-0.1" aria-hidden="true"></div>
+  <a class="back label" href="projects.html">&larr; All projects</a>
+  <div class="label" style="margin-bottom:18px">Case study / Applied AI</div>
+  <h1 id="ph" class="display xl" data-split>Titanic Survival Predictor</h1>
+  <div class="meta"><p class="lead rv">A Random Forest classifier trained on 891 passenger records, served through a Flask web app. Enter a passenger's details and get an instant survival prediction with a confidence score.</p></div>
+  <div class="mets rv" style="margin-top:72px;border-color:var(--ink)">
+    <div style="border-color:var(--ink)"><strong>891</strong><span>Passenger records</span></div>
+    <div style="border-color:var(--ink)"><strong>7</strong><span>Input features</span></div>
+    <div style="border-color:var(--ink)"><strong>RF</strong><span>Random Forest classifier</span></div>
+    <div style="border-color:var(--ink)"><strong>Live</strong><span>Browser-based predictions</span></div>
+  </div>
+</section>
+
+<section class="sec white">
+  <div class="inner">
+    <div class="sec-head">
+      <div class="idx rv">01 / Live demo</div>
+      <div>
+        <h2 class="lg display rv" data-split>The app in action</h2>
+        <p class="lead rv">Screen recording of the app running locally. The form takes class, gender, age, fare, family details, and port of embarkation, then returns the prediction with confidence bars.</p>
+      </div>
+    </div>
+    <div class="rv" style="margin-left:0">
+      <div class="frame">
+        <video controls preload="metadata" playsinline poster="assets/img/shots/titanic-poster.jpg">
+          <source src="assets/video/titanic-live-demo.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+      <p class="frame-cap">Demo recorded from the Flask app on localhost.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec cobalt">
+  <div class="inner split2" style="border-color:var(--white)">
+    <div>
+      <h3>Relationships in people data are rarely simple</h3>
+      <p>Survival depended on class, gender, age, fare, and family size together. Machine learning finds these patterns, and the app turns them into a tool anyone can use without statistics knowledge.</p>
+    </div>
+    <div>
+      <h3>Why Random Forest</h3>
+      <ul>
+        <li>Many decision trees trained on different subsets vote together</li>
+        <li>More stable than a single tree and less sensitive to noise</li>
+        <li>Gives a probability, so users see how confident the model is</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec white">
+  <div class="inner">
+    <div class="sec-head">
+      <div class="idx rv">02 / How it works</div>
+      <div><h2 class="lg display rv" data-split>From form to prediction</h2></div>
+    </div>
+    <div class="steps">
+      <div class="rv"><div class="big" aria-hidden="true">01</div><div><h3>Input</h3><p>Passenger class, gender, age, fare, siblings and spouses, parents and children, and port.</p></div></div>
+      <div class="rv"><div class="big" aria-hidden="true">02</div><div><h3>Process</h3><p>The form values are prepared into the same format the model was trained on.</p></div></div>
+      <div class="rv"><div class="big" aria-hidden="true">03</div><div><h3>Model</h3><p>The trained Random Forest estimates the survival probability.</p></div></div>
+      <div class="rv"><div class="big" aria-hidden="true">04</div><div><h3>Output</h3><p>The app shows survived or not, with confidence bars in the browser.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec lime">
+  <div class="inner split2" style="border-color:var(--ink)">
+    <div>
+      <h3>Tools used</h3>
+      <p>Built end to end in Python: data processing and training, then a web interface connected to the model.</p>
+    </div>
+    <div>
+      <div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">scikit-learn</span><span class="chip">Flask</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">Random Forest</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec white">
+  <div class="inner">
+    <div class="sec-head">
+      <div class="idx rv">03 / Technical report</div>
+      <div>
+        <h2 class="lg display rv" data-split>Method, data, and system design</h2>
+        <p class="lead rv">The full write-up covers the dataset, the modeling choices, and how the web app connects to the model.</p>
+      </div>
+    </div>
+    <div class="rv">
+      <iframe class="doc-embed" src="assets/pdf/titanic_report.pdf#view=FitH" title="Titanic survival predictor technical report"></iframe>
+      <div class="btn-row" style="margin-top:26px">
+        <a class="btn" href="assets/pdf/titanic_report.pdf" target="_blank" rel="noopener">Open report <span class="arr" aria-hidden="true">&rarr;</span></a>
+        <a class="btn solid" href="assets/pdf/titanic_report.pdf" download>Download PDF <span class="arr" aria-hidden="true">&rarr;</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="slab" aria-labelledby="cta">
+  <div class="inner">
+    <h2 id="cta" class="rv" data-split>Want an interactive model for your data?</h2>
+    <div class="row rv">
+      <p>I can turn a trained model into a web app your team can use in the browser.</p>
+      <div class="btn-row">
+        <a class="btn solid" href="contact.html">Start a project <span class="arr" aria-hidden="true">&rarr;</span></a>
+        <a class="btn" href="https://wa.me/923136483257" target="_blank" rel="noopener">WhatsApp <span class="arr" aria-hidden="true">&rarr;</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+</main>
+<footer class="foot">
+  <div class="foot-big" aria-hidden="true">Mudassar Murtaza</div>
+  <div class="foot-row">
+    <span>&copy; <span id="year"></span> Mudassar Murtaza. All rights reserved.</span>
+    <nav aria-label="Footer">
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+      <a href="mailto:ksir5009@gmail.com">Email</a>
+      <a href="https://wa.me/923136483257" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://kwork.com/user/ksir5009" target="_blank" rel="noopener">Kwork</a>
+      <a href="https://www.linkedin.com/in/mudassar-murtaza-997272201" target="_blank" rel="noopener">LinkedIn</a>
+    </nav>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
